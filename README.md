@@ -1,5 +1,10 @@
 # 🏨 Hotel Booking Cancellation Prediction
 
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white&style=for-the-badge)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white&style=for-the-badge)
+![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)
+
 ## 📌 Project Overview
 
 This project predicts whether a hotel booking will be **canceled (1)** or **not canceled (0)** using machine learning.
@@ -21,8 +26,9 @@ By analyzing booking patterns, we can identify high-risk cancellations and provi
 
 ## 📂 Dataset
 
-* **Source**: Hotel Booking Cancellation Dataset from kaggle
+* **Source**: Hotel Booking Cancellation Dataset from Kaggle (included as `booking.csv`)
 * **Target Variable**: `is_canceled`
+
 ---
 
 ## 🔍 Exploratory Data Analysis (EDA)
@@ -81,22 +87,33 @@ By analyzing booking patterns, we can identify high-risk cancellations and provi
 
 ---
 
+## 📂 Project Structure
+
+```
+booking_cancellation_prediction/
+├── booking.ipynb   # EDA, feature engineering, modelling, SHAP
+├── booking.csv     # Dataset
+└── LICENSE
+```
+
+---
+
 ## 📦 Installation & Usage
 
 Clone the repository:
 
 ```bash
-git clone https://github.com/fn12/booking_cancellation_prediction.git
+git clone https://github.com/fns12/booking_cancellation_prediction.git
 cd booking_cancellation_prediction
 ```
 
 Install dependencies:
 
 ```bash
-pip install -r requirements.txt
+pip install pandas numpy scikit-learn xgboost imbalanced-learn shap matplotlib seaborn jupyter
 ```
 
-Run Jupyter Notebook for training & evaluation:
+Run the notebook for training & evaluation:
 
 ```bash
 jupyter notebook booking.ipynb
@@ -115,12 +132,11 @@ jupyter notebook booking.ipynb
 
 ## 📝 License
 
-This project is licensed under the **MIT License** – feel free to use and modify.
+This project is licensed under the **MIT License**. Feel free to use and modify it.
 
 ---
 
 ## 🙌 Acknowledgments
 
 * Dataset: Kaggle
-* Libraries: `scikit-learn`, `xgboost`, `shap`, `matplotlib`, `seaborn`, `pandas`
-
+* Libraries: `scikit-learn`, `xgboost`, `imbalanced-learn`, `shap`, `matplotlib`, `seaborn`, `pandas`
